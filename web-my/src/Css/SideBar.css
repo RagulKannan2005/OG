@@ -1,0 +1,115 @@
+/* Root */
+.sidebar {
+  width: 220px;
+  height: 100vh;
+  background: #121212;
+  color: #ffffff;
+  display: flex;
+  flex-direction: column;
+  transition: width 0.25s ease;
+  font-family: system-ui, sans-serif;
+}
+
+/* Collapsed */
+.sidebar.collapsed {
+  width: 64px;
+}
+
+/* Top */
+.sidebar-top {
+  height: 56px;
+  padding: 0 14px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo {
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.menu-btn {
+  background: none;
+  border: none;
+  color: inherit;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+/* Nav */
+.sidebar-nav {
+  display: flex;
+  flex-direction: column;
+  padding: 8px;
+  gap: 4px;
+}
+
+.nav-item {
+  height: 44px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 0 12px;
+  border-radius: 8px;
+  cursor: pointer;
+  text-decoration: none;
+  color: inherit;
+  font-size: 14px;
+}
+
+.nav-item:hover {
+  background: #1f1f1f;
+}
+
+.nav-item.active {
+  background: #1f1f1f;
+}
+
+/* Icons */
+.icon {
+  font-size: 18px;
+  width: 24px;
+  text-align: center;
+}
+
+/* Footer */
+.sidebar-footer {
+  margin-top: auto;
+  padding: 12px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 13px;
+}
+
+.avatar {
+  font-size: 20px;
+}
+
+/* Hide text when collapsed */
+.sidebar.collapsed span:not(.icon):not(.avatar) {
+  display: none;
+}
+
+/* Active item */
+.nav-item.active {
+  background: #1f2933;
+  font-weight: 600;
+}
+
+/* Active indicator (left bar) */
+.nav-item.active::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  height: 24px;
+  width: 3px;
+  background: #3b82f6;
+  border-radius: 0 4px 4px 0;
+}
+
+/* Make nav-item position relative */
+.nav-item {
+  position: relative;
+}
